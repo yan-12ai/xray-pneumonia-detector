@@ -1,0 +1,7 @@
+data/
+models/*.pt
+outputs/gradcam_*.png
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/

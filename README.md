@@ -70,6 +70,8 @@ python scripts/download_data.py
 This creates `data/chest_xray/{train,val,test}/{NORMAL,PNEUMONIA}` and resizes images to 256×256 grayscale to speed up training (`--size 0` keeps the originals). The Kaggle copy by Paul Mooney has the same folder layout and also works.
 
 ## Usage
+The trained model from the results above is included as `models/best_model.pt` (45 MB), so `src.evaluate`, `src.predict` and the web demo work right after cloning, without training first.
+
 ```bash
 python -m src.train --epochs 10          # saves models/best_model.pt
 python -m src.evaluate                   # writes outputs/metrics.json + evaluation.png

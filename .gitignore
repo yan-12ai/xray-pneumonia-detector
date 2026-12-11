@@ -1,5 +1,6 @@
 data/
 models/*.pt
+!models/best_model.pt
 outputs/gradcam_*.png
 __pycache__/
 *.pyc
